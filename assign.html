@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>자동 인원 배치기</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav>
+  <a href="index.html">할 일 정렬기</a> |
+  <a href="assign.html">자동 인원 배치기</a>
+</nav>
+<hr>
+
+<h1>자동 인원 배치기</h1>
+
+<section class="card">
+  <h3>1. 인원 추가</h3>
+  <input id="personName" placeholder="이름 입력">
+  <button id="addPersonBtn">추가</button>
+  <div id="personList"></div>
+</section>
+
+<section class="card">
+  <h3>2. 행사 시간대</h3>
+  시작: <input type="time" id="eventStart"> 종료: <input type="time" id="eventEnd">
+  <button id="calcBtn">계산하기</button>
+</section>
+
+<section class="card">
+  <h3>결과</h3>
+  <div id="result"></div>
+</section>
+
+<script src="assign.js"></script>
+</body>
+</html>

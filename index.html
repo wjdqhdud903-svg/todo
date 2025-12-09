@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>할 일 자동 정렬기</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">할 일 정렬기</a> |
+  <a href="assign.html">자동 인원 배치기</a>
+</nav>
+<hr>
+
+<h1>할 일 자동 정렬기</h1>
+
+<section class="card">
+  <h3>할 일 추가</h3>
+  <input id="taskName" placeholder="할 일 입력">
+  <select id="priority">
+    <option value="1">우선순위 1 (높음)</option>
+    <option value="2">2</option>
+    <option value="3">3 (보통)</option>
+    <option value="4">4</option>
+    <option value="5">5 (낮음)</option>
+  </select>
+  <input id="deadline" type="date">
+  <select id="category">
+    <option value="학생회">학생회</option>
+    <option value="수업">수업</option>
+    <option value="알바">알바</option>
+    <option value="개인">개인</option>
+  </select>
+  <button id="addBtn">추가</button>
+</section>
+
+<section class="card">
+  <h3>정렬 기준</h3>
+  <select id="sortOption">
+    <option value="priority">우선순위</option>
+    <option value="deadline">마감일</option>
+    <option value="category">카테고리</option>
+  </select>
+  <button id="toggleCompleted" class="small">완료 숨기기/보기</button>
+</section>
+
+<section class="card">
+  <h3>할 일 목록</h3>
+  <div id="taskList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
